@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #DC143C;
+  --color-crimson-dark: #8B0000;
+  --color-crimson-deep: #4A0000;
+  --color-cream: #FAF4E8;
+  --color-cream-dark: #F5ECD6;
+  --color-ink: #06020a;
+  
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-ink text-cream font-serif;
+  }
+}
+
+@layer components {
+  .btn-premium {
+    @apply relative px-12 py-4 rounded-full border border-crimson/40 text-cream overflow-hidden transition-all duration-700 hover:border-crimson hover:shadow-[0_0_50px_rgba(220,20,60,0.4)];
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
